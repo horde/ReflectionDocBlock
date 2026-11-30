@@ -70,7 +70,7 @@ final class DocBlockFactory implements DocBlockFactoryInterface
      *
      * @return DocBlock
      */
-    public function create($docblock, Types\Context $context = null, Location $location = null)
+    public function create($docblock, ?Types\Context $context = null, ?Location $location = null)
     {
         if (is_object($docblock)) {
             if (!method_exists($docblock, 'getDocComment')) {

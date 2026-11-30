@@ -29,7 +29,7 @@ class Generic extends BaseTag implements Factory\StaticMethod
      * @param string $name Name of the tag.
      * @param Description $description The contents of the given tag.
      */
-    public function __construct($name, Description $description = null)
+    public function __construct($name, ?Description $description = null)
     {
         $this->validateTagName($name);
 
@@ -50,8 +50,8 @@ class Generic extends BaseTag implements Factory\StaticMethod
     public static function create(
         $body,
         $name = '',
-        DescriptionFactory $descriptionFactory = null,
-        TypeContext $context = null
+        ?DescriptionFactory $descriptionFactory = null,
+        ?TypeContext $context = null
     ) {
         Assert::string($body);
         Assert::stringNotEmpty($name);

@@ -54,7 +54,7 @@ class DescriptionFactory
      *
      * @return Description
      */
-    public function create($contents, TypeContext $context = null)
+    public function create($contents, ?TypeContext $context = null)
     {
         list($text, $tags) = $this->parse($this->lex($contents), $context);
 

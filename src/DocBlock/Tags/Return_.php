@@ -29,7 +29,7 @@ final class Return_ extends BaseTag implements Factory\StaticMethod
     /** @var Type */
     private $type;
 
-    public function __construct(Type $type, Description $description = null)
+    public function __construct(Type $type, ?Description $description = null)
     {
         $this->type = $type;
         $this->description = $description;
@@ -40,9 +40,9 @@ final class Return_ extends BaseTag implements Factory\StaticMethod
      */
     public static function create(
         $body,
-        TypeResolver $typeResolver = null,
-        DescriptionFactory $descriptionFactory = null,
-        TypeContext $context = null
+        ?TypeResolver $typeResolver = null,
+        ?DescriptionFactory $descriptionFactory = null,
+        ?TypeContext $context = null
     )
     {
         Assert::string($body);

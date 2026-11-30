@@ -33,7 +33,7 @@ final class Link extends BaseTag implements Factory\StaticMethod
      * @param string      $link
      * @param Description $description
      */
-    public function __construct($link, Description $description = null)
+    public function __construct($link, ?Description $description = null)
     {
         Assert::string($link);
 
@@ -44,7 +44,7 @@ final class Link extends BaseTag implements Factory\StaticMethod
     /**
      * {@inheritdoc}
      */
-    public static function create($body, DescriptionFactory $descriptionFactory = null, TypeContext $context = null)
+    public static function create($body, ?DescriptionFactory $descriptionFactory = null, ?TypeContext $context = null)
     {
         Assert::string($body);
         Assert::notNull($descriptionFactory);

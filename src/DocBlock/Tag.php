@@ -20,7 +20,7 @@ interface Tag
 
     public static function create($body);
 
-    public function render(Formatter $formatter = null);
+    public function render(?Formatter $formatter = null);
 
     public function __toString();
 }

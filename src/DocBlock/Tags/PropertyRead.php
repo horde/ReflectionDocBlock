@@ -38,7 +38,7 @@ class PropertyRead extends BaseTag implements Factory\StaticMethod
      * @param Type        $type
      * @param Description $description
      */
-    public function __construct($variableName, Type $type = null, Description $description = null)
+    public function __construct($variableName, ?Type $type = null, ?Description $description = null)
     {
         Assert::string($variableName);
 
@@ -52,9 +52,9 @@ class PropertyRead extends BaseTag implements Factory\StaticMethod
      */
     public static function create(
         $body,
-        TypeResolver $typeResolver = null,
-        DescriptionFactory $descriptionFactory = null,
-        TypeContext $context = null
+        ?TypeResolver $typeResolver = null,
+        ?DescriptionFactory $descriptionFactory = null,
+        ?TypeContext $context = null
     ) {
         Assert::stringNotEmpty($body);
         Assert::allNotNull([$typeResolver, $descriptionFactory]);

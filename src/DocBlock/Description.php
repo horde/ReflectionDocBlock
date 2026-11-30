@@ -78,7 +78,7 @@ class Description
      *
      * @return string
      */
-    public function render(Formatter $formatter = null)
+    public function render(?Formatter $formatter = null)
     {
         if ($formatter === null) {
             $formatter = new PassthroughFormatter();

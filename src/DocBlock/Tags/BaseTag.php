@@ -41,7 +41,7 @@ abstract class BaseTag implements DocBlock\Tag
         return $this->description;
     }
 
-    public function render(Formatter $formatter = null)
+    public function render(?Formatter $formatter = null)
     {
         if ($formatter === null) {
             $formatter = new Formatter\PassthroughFormatter();

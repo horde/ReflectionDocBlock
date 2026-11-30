@@ -67,7 +67,7 @@ interface TagFactory
      *
      * @return Tag A new tag object.
      */
-    public function create($tagLine, TypeContext $context = null);
+    public function create($tagLine, ?TypeContext $context = null);
 
     /**
      * Registers a handler for tags.

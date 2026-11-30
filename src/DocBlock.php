@@ -49,10 +49,10 @@ final class DocBlock
      */
     public function __construct(
         $summary = '',
-        DocBlock\Description $description = null,
+        ?DocBlock\Description $description = null,
         array $tags = [],
-        Types\Context $context = null,
-        Location $location = null,
+        ?Types\Context $context = null,
+        ?Location $location = null,
         $isTemplateStart = false,
         $isTemplateEnd = false
     )
